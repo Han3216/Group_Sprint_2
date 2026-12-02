@@ -28,6 +28,7 @@ Requirements for the Python code are the following modules:,
 * pandas
 * matplotlib.pyplot
 * scikit-learn
+* gensim 
 
 ## Evidence
 
