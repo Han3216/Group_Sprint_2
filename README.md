@@ -36,5 +36,6 @@ Our working is shown in our own directories,
 * EdenC/
 * HanaS/
 * MichalRF/
+* AstijusA
   
 We all did our indiviudal analysis of the data, then collaberated on the introduction and conclusion
